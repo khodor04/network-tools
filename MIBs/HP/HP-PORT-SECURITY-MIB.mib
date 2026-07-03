@@ -1,0 +1,24 @@
+-- HP-PORT-SECURITY-MIB.mib
+-- HP Port Security Management
+-- Vendor: HPE
+-- Base OID: 1.3.6.1.4.1.11.2
+-- Download from vendor support portal
+
+HP-PORT-SECURITY-MIB DEFINITIONS ::= BEGIN
+    IMPORTS
+        MODULE-IDENTITY, OBJECT-TYPE, OBJECT-IDENTITY FROM SNMPv2-SMI,
+        DisplayString FROM RFC1213-MIB;
+        
+    HP-PORT-SECURITY-MIB MODULE-IDENTITY
+        LAST-UPDATED "202401010000Z"
+        ORGANIZATION "HPE"
+        CONTACT-INFO
+            "Download from vendor support portal"
+        DESCRIPTION
+            "HP Port Security Management for HPE network devices"
+        ::= { 1.3.6.1.4.1.11.2 }
+        
+    -- Placeholder MIB - download actual file from HPE support portal
+    -- This file contains HPE-specific OIDs for network management
+    
+END

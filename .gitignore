@@ -1,0 +1,28 @@
+# Build artifacts
+build/
+dist/
+dist.zip
+*.spec.bak
+__pycache__/
+*.pyc
+
+# Runtime output
+results/
+
+# Real network config / capture data (contains internal IPs & credentials)
+config.ini
+allied telesis.txt
+Allied Telesis SNMP Walk.txt
+Allied Telesis SNMP Walk - Copy.txt
+DLink_Useful_MIBs_Report.txt
+test_file1.csv
+test_file2.csv
+
+# Large bundled installer
+prerequisites/nmap-7.95-setup.exe
+
+# Editor / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

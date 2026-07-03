@@ -1,0 +1,24 @@
+-- AT-SECURITY-MIB.mib
+-- Allied Telesis Security Management
+-- Vendor: Allied Telesis
+-- Base OID: 1.3.6.1.4.1.207.1
+-- Download from vendor support portal
+
+AT-SECURITY-MIB DEFINITIONS ::= BEGIN
+    IMPORTS
+        MODULE-IDENTITY, OBJECT-TYPE, OBJECT-IDENTITY FROM SNMPv2-SMI,
+        DisplayString FROM RFC1213-MIB;
+        
+    AT-SECURITY-MIB MODULE-IDENTITY
+        LAST-UPDATED "202401010000Z"
+        ORGANIZATION "Allied Telesis"
+        CONTACT-INFO
+            "Download from vendor support portal"
+        DESCRIPTION
+            "Allied Telesis Security Management for Allied Telesis network devices"
+        ::= { 1.3.6.1.4.1.207.1 }
+        
+    -- Placeholder MIB - download actual file from Allied Telesis support portal
+    -- This file contains Allied Telesis-specific OIDs for network management
+    
+END

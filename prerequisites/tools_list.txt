@@ -1,0 +1,51 @@
+# Additional Recommended Network Tools
+
+## Essential Network Tools
+1. **Nmap** - Network scanner and port discovery
+   - File: nmap-7.95-setup.exe
+   - Purpose: Network scanning, service detection, OS fingerprinting
+
+2. **Wireshark** - Network protocol analyzer
+   - Download from: https://www.wireshark.org/download.html
+   - Purpose: Packet capture and analysis, protocol inspection
+
+3. **SNMP Tools** - SNMP utilities
+   - Windows: Built into Windows (snmpwalk, snmpget)
+   - Linux: net-snmp-utils package
+   - Purpose: SNMP queries, MIB browsing
+
+## Optional but Useful Tools
+
+4. **Advanced IP Scanner** - GUI network scanner
+   - Download from: https://www.advanced-ip-scanner.com/
+   - Purpose: Quick network discovery, remote access
+
+5. **Angry IP Scanner** - Cross-platform network scanner
+   - Download from: https://angryip.org/download/
+   - Purpose: Fast IP scanning, port scanning
+
+6. **PuTTY** - SSH/Telnet client
+   - Download from: https://www.putty.org/
+   - Purpose: Remote device access, terminal emulation
+
+7. **WinSCP** - SFTP/SCP client
+   - Download from: https://winscp.net/eng/download.php
+   - Purpose: File transfer to/from network devices
+
+8. **MobaXterm** - All-in-one network toolkit
+   - Download from: https://mobaxterm.mobatek.net/
+   - Purpose: SSH, X11, RDP, VNC, and more
+
+## Python Libraries (Auto-installed)
+- pysnmp - SNMP protocol implementation
+- python-nmap - Python interface for nmap
+- pandas - Data manipulation and analysis
+- requests - HTTP library for web requests
+- configparser - Configuration file parsing
+- pyasn1 - ASN.1 library (version 0.4.8)
+
+## Installation Notes
+- Install Nmap first as it's required by the Python tools
+- Add Nmap installation directory to system PATH
+- Ensure SNMP community strings are configured on target devices
+- Some tools may require administrator privileges

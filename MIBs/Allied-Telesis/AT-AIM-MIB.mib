@@ -1,0 +1,13 @@
+-- AT-AIM-MIB.mib
+-- Allied Telesis MIB
+-- Download from: https://www.alliedtelesis.com/support/software/mibs
+-- Base OID: 1.3.6.1.4.1.207.1
+
+AT-AIM-MIB DEFINITIONS ::= BEGIN
+    IMPORTS
+        MODULE-IDENTITY, OBJECT-TYPE FROM SNMPv2-SMI;
+        
+    -- Placeholder MIB - download actual file from Allied Telesis website
+    -- This file contains common Allied Telesis OIDs for network management
+    
+END
